@@ -2,7 +2,13 @@
 
 ```lua
 local validCards(deck, color, num)
-    return deck.cards.whereOr("color","=",color,"num","=",num)
+    return filter(deck.cards, function (card) 
+        if card.color == color or card.value == num then
+            return true
+        end
+        return false
+    end
+    )
 end
 
 

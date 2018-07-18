@@ -1,4 +1,4 @@
-#### Note: It is still a plan
+#### Note: It is still a plan - but it is a good plan to help me find out what will I need
 
 ```lua
 local validCards(deck, color, num)

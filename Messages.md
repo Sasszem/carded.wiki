@@ -11,3 +11,16 @@ The messages are sorted into categories
  - Object data
  - Int response - matches query's id
 
+### CardManager
+
+#### ListCards
+ - List<Card> cards
+ - automatically sent by the CM on init
+
+#### ListDecks
+ - List<Deck> decks
+ - automatically sent by the CM on init
+
+#### MoveCard
+ - String to
+ - Int id

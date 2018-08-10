@@ -13,6 +13,10 @@ The messages are sorted into categories
 
 ### CardManager
 
+#### init
+ - initiates component
+ - loads file resources
+
 #### ListCards
  - List<Card> cards
  - automatically sent by the CM on init
@@ -24,3 +28,12 @@ The messages are sorted into categories
 #### MoveCard
  - String to
  - Int id
+
+### Lua
+
+#### init
+ - initiates LuaComponent
+ - loads and runs file resources
+
+#### mainLoop
+ - start mainLoop
